@@ -1,0 +1,4 @@
+kafka-python
+fastavro
+neo4j
+pytest>=7.0.0

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment variables (sensitive only)
+.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Project specific
+data/*
+!data/.gitkeep
+*.log
+infrastructure/neo4j/import/*
+!infrastructure/neo4j/import/.gitkeep
+infrastructure/neo4j/data/
+
+Toy Project Data Engineer.md

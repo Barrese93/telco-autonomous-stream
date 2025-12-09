@@ -1,0 +1,38 @@
+{
+  "type": "record",
+  "name": "NetworkTelemetry",
+  "namespace": "com.telco.network",
+  "doc": "Network telemetry event from router interfaces",
+  "fields": [
+    {
+      "name": "event_uuid",
+      "type": "string",
+      "doc": "Unique identifier for this telemetry event"
+    },
+    {
+      "name": "timestamp_ms",
+      "type": "long",
+      "doc": "Event timestamp in milliseconds since epoch"
+    },
+    {
+      "name": "router_id",
+      "type": "string",
+      "doc": "Router identifier (e.g., RTR_001)"
+    },
+    {
+      "name": "interface_id",
+      "type": "string",
+      "doc": "Network interface identifier (e.g., eth0)"
+    },
+    {
+      "name": "packet_loss_pct",
+      "type": "double",
+      "doc": "Packet loss percentage (0.0 to 100.0)"
+    },
+    {
+      "name": "latency_ms",
+      "type": "int",
+      "doc": "Network latency in milliseconds"
+    }
+  ]
+}
